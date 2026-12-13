@@ -1,0 +1,2 @@
+--------- beginning of main
+12-13 00:20:29.471  2658  2658 I YTTEST  : YTTEST BLOCKED BOT_CHECK: YouTube asked to confirm you're not a bot. Open YouTube in your browser, finish the check, and try again later.
